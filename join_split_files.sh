@@ -1,0 +1,16 @@
+#!/bin/bash
+
+cat system/app/Photos/Photos.apk.* 2>/dev/null >> system/app/Photos/Photos.apk
+rm -f system/app/Photos/Photos.apk.* 2>/dev/null
+cat system/app/CLiP/CLiP.apk.* 2>/dev/null >> system/app/CLiP/CLiP.apk
+rm -f system/app/CLiP/CLiP.apk.* 2>/dev/null
+cat system/app/SamsungConnect/SamsungConnect.apk.* 2>/dev/null >> system/app/SamsungConnect/SamsungConnect.apk
+rm -f system/app/SamsungConnect/SamsungConnect.apk.* 2>/dev/null
+cat system/app/Chrome/Chrome.apk.* 2>/dev/null >> system/app/Chrome/Chrome.apk
+rm -f system/app/Chrome/Chrome.apk.* 2>/dev/null
+cat system/priv-app/GmsCore/GmsCore.apk.* 2>/dev/null >> system/priv-app/GmsCore/GmsCore.apk
+rm -f system/priv-app/GmsCore/GmsCore.apk.* 2>/dev/null
+cat system/priv-app/Velvet/Velvet.apk.* 2>/dev/null >> system/priv-app/Velvet/Velvet.apk
+rm -f system/priv-app/Velvet/Velvet.apk.* 2>/dev/null
+cat system/priv-app/StickerFaceAR/StickerFaceAR.apk.* 2>/dev/null >> system/priv-app/StickerFaceAR/StickerFaceAR.apk
+rm -f system/priv-app/StickerFaceAR/StickerFaceAR.apk.* 2>/dev/null
